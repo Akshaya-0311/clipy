@@ -13,6 +13,8 @@
 	 |
 	<a href="https://clipy.online/docs/clipy-local">Clipy Local docs</a>
 	 |
+	<a href="docs/moments.md">Moments guide</a>
+    |
 	<a href="https://arecformat.org/spec">AREC format</a>
 	 |
 	<a href="https://github.com/clipy-recorder/clipy/discussions">Discussions</a>
