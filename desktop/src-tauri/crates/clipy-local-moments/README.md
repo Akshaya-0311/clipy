@@ -4,6 +4,8 @@ Picks the moments of a screen recording worth a screenshot, on the user's
 machine. The desktop app's local edition uses it in place of Clipy's hosted
 moment selection.
 
+For a user-facing explanation of the moment-selection rules, see the [Moments guide](../../../../docs/moments.md).
+
 - **Rules, always, offline.** Hold-Control flares, pen drawings, click clusters
   with their accessibility labels, and pointer rests, read from the
   interaction sidecar. Nothing leaves the machine.
